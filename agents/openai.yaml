@@ -1,0 +1,4 @@
+interface:
+  display_name: "Campus Emblem Film"
+  short_description: "Create school-specific emblem films"
+  default_prompt: "Use $campus-emblem-film to make a continuous emblem-tracing film for the named school, using its verified imagery and exact official emblem."
