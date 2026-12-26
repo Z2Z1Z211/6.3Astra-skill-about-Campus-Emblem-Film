@@ -1,16 +1,21 @@
 # 6.3Astra-skill
-Reusable Codex skill for school-specific emblem films
+
+适用于不同学校的校徽主题短片 Codex Skill。
 
 ## Campus Emblem Film
 
-This repository contains a reusable Codex skill for school-specific emblem films. It defaults to a continuous photo-edge tracing reveal when that style is requested, while also supporting thematic transformation when explicitly requested. Every new school needs its own verified identity, emblem, and suitable source imagery.
+本仓库提供一套可复用的校园校徽短片制作方法。用户要求描边/绘制效果时，默认采用连续描线：让校园照片中的真实边缘与校徽轮廓准确匹配，线条连续推进，最后呈现端正、比例准确的校徽。若用户明确要求意象转化，则改用有依据的主题转化方式。
 
-## Use in Codex
+方法可以复用，学校身份与素材不能照搬。每次制作都要针对目标学校重新核实校名、校徽、校园照片、事实和来源；不能把其他学校的建筑、校色、成就或影像误用到新学校。
 
-Install this folder under `$CODEX_HOME/skills/campus-emblem-film/` (or `~/.codex/skills/campus-emblem-film/`). In a new conversation, invoke `$campus-emblem-film` and provide the target school's official emblem plus any authorized photographs, project files, and delivery requirements. If the skill is not installed, open this repository and ask Codex to read `SKILL.md` and the linked references.
+## 在 Codex 中使用
 
-## Example
+将本仓库中的 Skill 文件夹安装到 `$CODEX_HOME/skills/campus-emblem-film/`（或 `~/.codex/skills/campus-emblem-film/`）。在新对话中输入 `$campus-emblem-film`，并提供目标学校的官方校徽、可使用的照片、项目文件和视频交付要求。
 
-> Use `$campus-emblem-film` to create a continuous emblem-tracing film for the target school using its official emblem and authorized campus photographs in this workspace. First check that each photographed edge genuinely matches the next emblem contour, then render and verify the film.
+如果尚未安装，可在 Codex 中打开本仓库，并让它先阅读 `SKILL.md` 以及其中链接的参考文档。
 
-The workflow can be repeated for another school, but do not reuse facts, footage, logos, campus names, or identity colors from a previous school. The skill contains creative and production guidance only; no school emblem, school photos, music, or footage are bundled.
+## 示例
+
+> 使用 `$campus-emblem-film`，根据本工作区中目标学校的官方校徽和可使用的校园照片，制作一个连续描线、最终准确呈现校徽的短片。先检查每张照片的真实边缘是否能与对应校徽轮廓匹配，再制作并检查成片。
+
+本仓库只包含创意与制作指导，不包含任何学校的校徽、校园照片、音乐或视频素材。
